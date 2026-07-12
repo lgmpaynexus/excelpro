@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ExcelPro Business Support | Payroll & Business Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:white;
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+    z-index:999;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#0056b3;
+}
+
+.logo span{
+    color:#28a745;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#0056b3;
+}
+
+.hero{
+    margin-top:80px;
+    height:90vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(135deg,#0056b3,#0b8ee6);
+    color:white;
+}
+
+.hero-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#28a745;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1f7d34;
+}
+
+.hero img{
+    width:100%;
+}
+
+section{
+    padding:80px 0;
+}
+
+.title{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:50px;
+    color:#0056b3;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0056b3;
+    margin-bottom:15px;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+}
+
+.about h2{
+    color:#0056b3;
+    margin-bottom:20px;
+}
+
+.about p{
+    line-height:1.8;
+}
+
+.contact{
+    background:#0056b3;
+    color:white;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:20px;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    background:#00264d;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:900px){
+
+.hero-content,
+.about{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.hero{
+height:auto;
+padding:80px 0;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+Excel<span>Pro</span>
+</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container hero-content">
+
+<div>
+
+<h1>Professional Payroll & Business Support Services</h1>
+
+<p>
+
+ExcelPro Business Support provides reliable payroll processing,
+government compliance, bookkeeping, accounting support, and business solutions
+for startups, SMEs, and growing companies throughout the Philippines.
+
+</p>
+
+<a href="#contact" class="btn">Get Free Consultation</a>
+
+</div>
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<div class="container">
+
+<h2 class="title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+
+<h3>Payroll Processing</h3>
+
+<p>
+
+Accurate payroll computation, payslip generation, payroll reports,
+salary adjustments, overtime, holiday pay, deductions, and payroll summaries.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Government Compliance</h3>
+
+<p>
+
+Preparation of SSS, PhilHealth, Pag-IBIG, BIR payroll reports,
+mandatory contributions, and compliance requirements.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Bookkeeping</h3>
+
+<p>
+
+General bookkeeping, financial reports,
+bank reconciliation,
+journal entries,
+and accounting support.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Business Support</h3>
+
+<p>
+
+Excel automation,
+business reporting,
+financial analysis,
+HR payroll templates,
+and customized Excel solutions.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="container about">
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+<div>
+
+<h2>Why Choose ExcelPro Business Support?</h2>
+
+<p>
+
+We help businesses simplify payroll administration and accounting processes through
+accurate computation, reliable reporting, and efficient business solutions.
+
+Our goal is to allow business owners to focus on growing their company while we
+handle payroll and financial support with professionalism and confidentiality.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<h2>Contact Us</h2>
+
+<p><strong>ExcelPro Business Support</strong></p>
+
+<p>Payroll Services • Bookkeeping • Accounting Support</p>
+
+<p>Email: excelpro.lgm@gmail.com</p>
+
+<p>Phone: +63 945 610 7407</p>
+
+<p>Philippines</p>
+
+<br>
+
+<a href="#" class="btn">Request a Quote</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 ExcelPro Business Support. All Rights Reserved.
+
+</footer>
+
+</body>
+</html>
